@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(powershell.exe -NoProfile -File .claude/scripts/check-docs.ps1)",
+      "Bash(powershell.exe -NoProfile -File .claude/scripts/check-docs.ps1 -Overview)",
+      "Bash(powershell.exe -NoProfile -File .claude/scripts/test-check-docs.ps1)",
+      "Bash(powershell.exe -NoProfile -File .claude/scripts/test-status-log.ps1)",
+      "PowerShell(powershell.exe -NoProfile -File .claude/scripts/check-docs.ps1)",
+      "PowerShell(powershell.exe -NoProfile -File .claude/scripts/check-docs.ps1 -Overview)",
+      "PowerShell(powershell.exe -NoProfile -File .claude/scripts/test-check-docs.ps1)",
+      "PowerShell(powershell.exe -NoProfile -File .claude/scripts/test-status-log.ps1)"
+    ],
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git checkout -b *)",
+      "Bash(git switch -c *)",
+      "Bash(gh pr create *)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean *)",
+      "Bash(git restore *)",
+      "Bash(git checkout -- *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git push *)",
+      "PowerShell(git checkout -b *)",
+      "PowerShell(git switch -c *)",
+      "PowerShell(gh pr create *)",
+      "PowerShell(git reset --hard*)",
+      "PowerShell(git clean *)",
+      "PowerShell(git restore *)",
+      "PowerShell(git checkout -- *)"
+    ],
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/secrets.*)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe",
+            "args": [
+              "-NoProfile",
+              "-NonInteractive",
+              "-File",
+              "${CLAUDE_PROJECT_DIR}/.claude/scripts/log-status.ps1"
+            ],
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe",
+            "args": [
+              "-NoProfile",
+              "-NonInteractive",
+              "-File",
+              "${CLAUDE_PROJECT_DIR}/.claude/scripts/log-status.ps1"
+            ],
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe",
+            "args": [
+              "-NoProfile",
+              "-NonInteractive",
+              "-File",
+              "${CLAUDE_PROJECT_DIR}/.claude/scripts/log-status.ps1"
+            ],
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

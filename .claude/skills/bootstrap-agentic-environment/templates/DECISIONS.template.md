@@ -14,6 +14,10 @@ skutečných schválení**. Pravidla viz
   delegaci stanovilo; nevydávej je za lidské schválení.
 - Schválení nevzniká jako vedlejší efekt zápisu souboru, mlčením ani
   úspěchem nástroje.
+- Pole a jejich pořadí podle vzoru. `Stav` obsahuje jen jeden slug.
+  `prijato` vyžaduje pole `Schválení` (s položkou `Schválil`, nebo odkazem na
+  delegující `DEC-*`); `nahrazeno` vyžaduje vzájemný odkaz v poli
+  `Nahrazuje / Nahrazeno`.
 
 ## Vzor rozhodnutí (není záznam)
 

@@ -4,6 +4,10 @@ Jediný zdroj pravdy pro **účel, rozsah, požadavky, omezení a akceptační
 kritéria**. Naplňuje se během discovery; viz
 [`AGENTS.md`](AGENTS.md), sekce 3.1.
 
+Záznamy mají pole a jejich pořadí podle vzoru své sekce. Pole `Schválení`
+a `Vazby` jsou volitelná; při stavu `schvaleno` je `Schválení` s odkazem na
+přijaté `DEC-*` povinné. Pole `Stav` obsahuje jen jeden slug.
+
 Hodnota `nezjištěno` znamená, že informace dosud nebyla získána od člověka.
 Není to fakt ani rozhodnutí. Nevyplňuj ji odhadem.
 
@@ -66,6 +70,7 @@ Vzor (není záznam):
 - Omezení: Přesné znění hranice.
 - Původ: Kdo omezení stanovil.
 - Stav: navrh
+- Schválení: (DEC-xxx při stavu schvaleno)
 - Dopad: Na co má vliv.
 ```
 
@@ -85,6 +90,7 @@ Vzor (není záznam):
 - Očekávaný výsledek: Pozorovatelné chování.
 - Způsob ověření: Test, manuální postup, měření – konkrétně.
 - Stav: navrh
+- Schválení: (DEC-xxx při stavu schvaleno)
 ```
 
 Vyhni se formulacím „rychlé“, „uživatelsky přívětivé“ bez vyjasněného významu.

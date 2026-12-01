@@ -37,7 +37,7 @@ Formát záznamu (vzor, není záznam):
 - Blokuje: Co nelze bez odpovědi správně udělat (ID nebo „nic“).
 - Rozhodne: Osoba nebo role, je-li známa.
 - Stav: otevreno
-- Výsledek: (po vyřešení odkaz na DEC/FR/…, ne kopie)
+- Výsledek: (volitelné; při stavu vyreseno povinné) odkaz na DEC/FR/…, ne kopie
 ```
 
 ### Záznamy

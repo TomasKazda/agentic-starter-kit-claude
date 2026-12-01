@@ -12,7 +12,11 @@ pravidla důkazů viz [`AGENTS.md`](AGENTS.md), sekce 8.
   proces) mají vazbu na `DEC-*` nebo explicitní zadání.
 - Pořadí v souboru není závislost; závislosti jsou pouze v poli `Závislosti`.
 - `dokonceno` vyžaduje vyplněné pole `Ověření` se skutečným výsledkem.
-- Blokovaný úkol má důvod a podmínku odblokování; zrušený zachová důvod.
+- Pole a jejich pořadí podle vzoru; jiná pole nepřidávej. `Stav` obsahuje
+  jen jeden slug, důvody a odkazy patří do ostatních polí.
+- `k-overeni` a `dokonceno` vyžadují vyplněný `Ověření → Výsledek`.
+- Blokovaný úkol má v poli `Poznámky` důvod a podmínku odblokování; zrušený
+  zachová důvod.
 
 ## Vzor záznamu (není úkol, nevyčerpává ID)
 

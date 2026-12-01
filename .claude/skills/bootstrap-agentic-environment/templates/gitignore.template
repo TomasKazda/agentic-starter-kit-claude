@@ -1,0 +1,5 @@
+# Agentní prostředí – lokální stav a osobní nastavení (nesdílet)
+/.local/status-log/
+/LOGS.md.*.tmp
+/CLAUDE.local.md
+/.claude/settings.local.json
